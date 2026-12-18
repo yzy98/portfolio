@@ -7,6 +7,7 @@ import { HOME, SITE, SOCIALS } from "@/consts";
 import PageLayout from "@/layouts/page-layout.astro";
 import { getProjects, getWorks } from "@/lib/data-utils";
 import GithubSvg from "@/svg/github-svg.astro";
+import LinkedinSvg from "@/svg/linkedin-svg.astro";
 import MailSvg from "@/svg/mail-svg.astro";
 import XSvg from "@/svg/x-svg.astro";
 
@@ -39,22 +40,18 @@ const displayedWorks = (await getWorks()).slice(0, SITE.NUM_WORKS_ON_HOMEPAGE);
             I am currently building{" "}
             <Link href="https://github.com/yzy98/geho" external>Geho</Link>
             {", "}
-            a self-hosted AI support platform that turns company knowledge into
-            grounded answers through hybrid retrieval, with embeddable chat and
-            traceable conversations.
+            a self-hosted, multi-tenant AI customer support platform with hybrid
+            retrieval, background processing, and an embeddable React widget.
           </p>
           <p class="slide-enter">
-            Recently, I joined {" "}
+            I'm also a member of{" "}
             <Link
               href="https://www.toptal.com/developers/resume/zi-yang#VaWZxo"
               external
             >
               Toptal
             </Link>
-            {" "}
-            as a freelance full-stack developer, focusing on end-to-end product
-            development across frontend interfaces, backend services, and
-            AI-powered workflows.
+            , where I'm available for freelance full-stack development.
           </p>
         </article>
       </section>
@@ -102,8 +99,9 @@ const displayedWorks = (await getWorks()).slice(0, SITE.NUM_WORKS_ON_HOMEPAGE);
                 label={`${SITE.NAME} on ${SOCIAL.NAME}`}
                 underline={false}
                 >
-                {SOCIAL.NAME === "x" && <XSvg height={18} width={18} />}
                 {SOCIAL.NAME === "github" && <GithubSvg height={18} width={18} />}
+                {SOCIAL.NAME === "linkedin" && <LinkedinSvg height={18} width={18} />}
+                {SOCIAL.NAME === "x" && <XSvg height={18} width={18} />}
               </Link>
               |
             </li>

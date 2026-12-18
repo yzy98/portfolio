@@ -25,12 +25,16 @@ export const PROJECTS: Metadata = {
 
 export const SOCIALS: Social[] = [
   {
-    NAME: "x",
-    HREF: "https://x.com/zi_yang72005",
-  },
-  {
     NAME: "github",
     HREF: "https://github.com/yzy98",
+  },
+  {
+    NAME: "linkedin",
+    HREF: "https://www.linkedin.com/in/zi-yang-813239274",
+  },
+  {
+    NAME: "x",
+    HREF: "https://x.com/zi_yang72005",
   },
 ];
 
